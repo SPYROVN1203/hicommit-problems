@@ -1,11 +1,11 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  float w, h, bmi;
+  bmi = w/(h/100)^2;
+  if (bmi < 18.5) printf("UNDERWEIGHT");
+  if (bmi >= 18.5 && bmi < 25) printf("NORMAL");
+  if (bmi >= 25 && bmi < 30) printf("OVERWEIGHT");
+  if (bmi >= 30) printf("OBESE");
+  return 0;
 }
