@@ -2,7 +2,7 @@
 
 int main() {
   double w, h, bmi;
-  scanf("%f %f",&w,&h);
+  scanf("%lf %lf",&w,&h);
   bmi = w / ((h/100.0)*(h/100.0)); 
   if (bmi < 18.5) printf("UNDERWEIGHT");
   if (bmi >= 18.5 && bmi < 25) printf("NORMAL");
