@@ -2,7 +2,7 @@
 
 int main() {
   float w, h, bmi;
-  bmi = (w/(h/100))*(w/(h/100));
+  bmi = w/((h/100)*(h/100));
   if (bmi < 18.5) printf("UNDERWEIGHT");
   if (bmi >= 18.5 && bmi < 25) printf("NORMAL");
   if (bmi >= 25 && bmi < 30) printf("OVERWEIGHT");
