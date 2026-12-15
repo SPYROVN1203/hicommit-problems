@@ -33,6 +33,7 @@ int main() {
     if (d>30){
       printf("INVALID");
       return 0;
+    }
   }
   printf("VALID");
   return 0;
