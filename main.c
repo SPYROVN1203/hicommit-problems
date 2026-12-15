@@ -34,6 +34,6 @@ int main() {
       printf("INVALID");
       return 0;
   }
-  printf("VALID")
+  printf("VALID");
   return 0;
 }
