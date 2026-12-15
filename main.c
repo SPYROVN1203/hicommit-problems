@@ -36,6 +36,6 @@ int main() {
       return 0;
     }
   }
-  printf("VALID");
+  printf("%d %d %d",d,m,y);
   return 0;
 }
