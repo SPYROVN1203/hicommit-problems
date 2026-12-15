@@ -3,7 +3,7 @@
 int main() {
   int d,m,y,nn;
   scanf("%d %d %d",&d,&m,&y);
-  if (m < 1 || m > 12 || d < 1){
+  if (m < 1 || m > 12 || d < 1 || y < 1){
     printf("INVALID");
     return 0;
   }
