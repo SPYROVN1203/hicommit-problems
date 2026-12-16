@@ -3,8 +3,8 @@
 int main() {
   int n, i;
   scanf("%d",&n);
-  if (n == 2){
-    printf("YES");
+  if (n <= 1){
+    printf("NO");
     return 0;
   }
   for (i = 2; i < n; i++){
