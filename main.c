@@ -1,11 +1,17 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  int n, i, a=0,b=0,c=0;
+  scanf("%d",&n);
+  int *a = (int*) malloc(n*sizeof(int));
+  for (i = 0; i < n; i++){
+    scanf("%d",&a[i]);
+  }
+  for (i = 0; i < n; i++){
+    if (a[i]>0) a++;
+    else if (a[i]<0) b++;
+    else c++;
+  }
+  printf("%d %d %d",a,b,c);
+  return 0;
 }
