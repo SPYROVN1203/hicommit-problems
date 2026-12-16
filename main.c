@@ -3,12 +3,11 @@
 int main() {
   int n, s = 0, t;
   scanf("%d",&n);
-  do{
+  while(n>0){
     t = n%10;
     s += t;
     n /= 10;    
   }
-  while(n>0);
-  printf("%d",t);
+  printf("%d",s);
   return 0;
 }
