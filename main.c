@@ -5,11 +5,11 @@ int main() {
   scanf("%d",&n);
   int *arr = (int*) malloc(n*sizeof(int));
   for (i = 0; i < n; i++){
-    scanf("%d",&a[i]);
+    scanf("%d",&arr[i]);
   }
   for (i = 0; i < n; i++){
-    if (a[i]>0) a++;
-    else if (a[i]<0) b++;
+    if (arr[i]>0) a++;
+    else if (arr[i]<0) b++;
     else c++;
   }
   printf("%d %d %d",a,b,c);
